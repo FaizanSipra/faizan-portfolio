@@ -1,7 +1,7 @@
 {
       "name": "Faizan Ahmad Portfolio",
       "version": "0.1.0",
-      "homepage": "https://FaizanSipra.github.io/portfolio",
+      "homepage": "https://FaizanSipra.github.io/faizan-portfolio/",
       "private": true,
       "dependencies": {
             "@radix-ui/react-accordion": "^1.2.3",
@@ -54,9 +54,9 @@
             "vite": "6.3.5"
       },
       "scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-}
+            "dev": "vite",
+            "build": "vite build",
+            "predeploy": "npm run build",
+            "deploy": "gh-pages -d dist"
+      }
 }
